@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
+    <fieldset name="cms_version_history" sortOrder="1000">
+        <settings>
+            <collapsible>true</collapsible>
+            <label translate="true">Version History</label>
+        </settings>
+        <insertListing name="cms_page_version_listing">
+            <settings>
+                <autoRender>true</autoRender>
+                <dataLinks>
+                    <exports>false</exports>
+                    <imports>true</imports>
+                </dataLinks>
+                <externalProvider>cms_page_version_listing.cms_page_version_listing_data_source</externalProvider>
+                <selectionsProvider>cms_page_version_listing.cms_page_version_listing.cms_page_version_columns.ids</selectionsProvider>
+                <dataScope>cms_page_version_listing</dataScope>
+                <ns>cms_page_version_listing</ns>
+                <exports>
+                    <link name="page_id">${ $.externalProvider }:params.page_id</link>
+                </exports>
+                <imports>
+                    <link name="page_id">${ $.provider }:data.page_id</link>
+                </imports>
+            </settings>
+        </insertListing>
+    </fieldset>
+</form>

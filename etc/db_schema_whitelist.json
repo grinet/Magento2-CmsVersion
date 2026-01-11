@@ -1,0 +1,57 @@
+{
+    "cms_page_version": {
+        "column": {
+            "version_id": true,
+            "page_id": true,
+            "title": true,
+            "page_layout": true,
+            "meta_keywords": true,
+            "meta_description": true,
+            "identifier": true,
+            "content_heading": true,
+            "content": true,
+            "is_active": true,
+            "sort_order": true,
+            "layout_update_xml": true,
+            "custom_theme": true,
+            "custom_root_template": true,
+            "custom_layout_update_xml": true,
+            "layout_update_selected": true,
+            "custom_theme_from": true,
+            "custom_theme_to": true,
+            "meta_title": true,
+            "store_ids": true,
+            "admin_id": true,
+            "admin_user": true,
+            "admin_ip": true,
+            "cms_version_created_at": true
+        },
+        "index": {
+            "CMS_PAGE_VERSION_PAGE_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    },
+    "cms_block_version": {
+        "column": {
+            "version_id": true,
+            "block_id": true,
+            "title": true,
+            "identifier": true,
+            "content": true,
+            "is_active": true,
+            "store_ids": true,
+            "admin_id": true,
+            "admin_user": true,
+            "admin_ip": true,
+            "cms_version_created_at": true
+        },
+        "index": {
+            "CMS_BLOCK_VERSION_BLOCK_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true
+        }
+    }
+}

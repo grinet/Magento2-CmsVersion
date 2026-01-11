@@ -1,0 +1,31 @@
+{
+    "name": "grinet/cms-version",
+    "description": "Magento 2 module for versioning CMS Pages and Blocks with admin metadata and restore functionality.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Grinet",
+            "email": "info@grinet.com.tr"
+        },
+        {
+            "name": "Hidayet OK",
+            "email": "hidonet@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "~7.4.0||~8.1.0||~8.2.0||~8.3.0",
+        "magento/module-cms": "*",
+        "magento/module-user": "*",
+        "magento/module-backend": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Grinet\\CmsVersion\\": ""
+        }
+    }
+}
