@@ -21,14 +21,14 @@ A powerful Magento 2 module that automatically tracks changes to CMS Pages and B
 ## Requirements
 
 - Magento 2.4.x
-- PHP 7.4 | 8.1 | 8.2 | 8.3
+- PHP 7.4 | 8.1 | 8.2 | 8.3 | 8.4 | 8.5
 
 ## Installation
 
 ### Via Composer (Recommended)
 
 ```bash
-composer require grinet/module-cms-version
+composer require grinet/cms-version
 php bin/magento setup:upgrade
 php bin/magento cache:flush
 ```
@@ -65,7 +65,13 @@ This project is licensed under the MIT License - see the [LICENSE.txt](LICENSE.t
 
 ## Support
 
-For any issues or feature requests, please open an issue on the [GitHub repository](https://github.com/grinet/module-cms-version).
+For any issues or feature requests, please open an issue on the [GitHub repository](https://github.com/grinet/cms-version).
 
 ---
 Developed by [Grinet](https://www.grinet.com.tr) and [Hidayet OK](mailto:hidonet@gmail.com)
+
+## PHP compatibility
+
+PHP 8.5 syntax and PHPCompatibility static checks were run on this release. Existing minimum PHP requirements are retained. Use a Magento release that supports your PHP runtime; syntax/static checks alone do not verify installation, DI compilation or storefront/admin behavior.
+
+The Composer `mage-os` and `mageos` keywords indicate expected compatibility based on Mage-OS retaining Magento namespaces and replacing the corresponding `magento/*` packages. The existing Magento requirements are preserved. No full Mage-OS integration test was performed. See https://mage-os.org/faq/ and https://repo.mage-os.org/packages.json.

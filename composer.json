@@ -1,8 +1,9 @@
 {
     "name": "grinet/cms-version",
+    "keywords": ["magento2", "mage-os", "mageos"],
     "description": "Magento 2 module for versioning CMS Pages and Blocks with admin metadata and restore functionality.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "authors": [
         {
@@ -15,7 +16,7 @@
         }
     ],
     "require": {
-        "php": "~7.4.0||~8.1.0||~8.2.0||~8.3.0",
+        "php": "~7.4.0||~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/module-cms": "*",
         "magento/module-user": "*",
         "magento/module-backend": "*"
